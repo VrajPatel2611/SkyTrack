@@ -1,0 +1,7 @@
+{
+  "name": "SkyTrack AI",
+  "description": "An immersive, AI-powered airline tracker that adapts to your local time and environment.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
